@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Build AI That's Safe, Private, and Regulatory-Ready | XiMil AI Safety Consulting</title>
-    <meta name="description" content="XiMil Canadian AI safety and privacy consulting for regulated industries. Help your organization deploy ethical AI without compromising data privacy or regulatory compliance.">
-    
+    <title>XiMil | Security, Engineering and Private AI for Products That Handle Sensitive Data</title>
+    <meta name="description" content="XiMil is a Vancouver engineering and security firm. We review, harden and build software for startups in fintech, insurance, health and legal, so their customers' security teams say yes.">
+
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- Icons -->
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
-    
+
     <!-- Stylesheet -->
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -21,19 +21,17 @@
         <div class="container">
             <div class="header-content">
                 <a href="index.html">
-                    <img src="logo.png" alt="XiMil - AI Safety Consulting" class="logo">
+                    <img src="logo.png" alt="XiMil" class="logo">
                 </a>
                 <nav>
                     <ul class="nav-links">
                         <li><a href="#services">Services</a></li>
-                        <li><a href="#models">AI Models</a></li>
-                        <li><a href="#industries">Industries</a></li>
-                        <li><a href="#platform">Platform</a></li>
+                        <li><a href="ship-ready.html">Ship-Ready Check</a></li>
+                        <li><a href="#about">About</a></li>
                         <li><a href="articles.html">News</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                        <li><button class="btn btn-primary" onclick="scrollToWaitlist()">Join Waitlist</button></li>
+                        <li><a href="#contact" class="btn btn-primary">Talk to us</a></li>
                     </ul>
-                    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Open menu">
                         <i data-lucide="menu"></i>
                     </button>
                 </nav>
@@ -41,366 +39,212 @@
         </div>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero">
         <div class="container">
             <div class="hero-content">
                 <div class="fade-in">
-                    <h1 class="display-h1">Build AI That's Safe, Private, and Regulatory-Ready</h1>
-                    <p class="body-large">XiMil helps your organization deploy ethical AI without compromising data privacy or regulatory compliance</p>
-                    <div class="input-group">
-                        <input type="email" class="input" placeholder="Enter your email address" id="email-input">
-                        <button class="btn btn-primary btn-input" onclick="joinWaitlist()">Join Our Waitlist</button>
+                    <h1 class="display-h1">Ship software your customers' security teams will approve</h1>
+                    <p class="body-large">XiMil is a Vancouver engineering and security firm. We review, harden and build products for startups in fintech, insurance, health and legal, so the bank, insurer or health authority on the other side of the deal says yes.</p>
+                    <div class="cta-row">
+                        <a href="ship-ready.html" class="btn btn-primary">Get a Ship-Ready Check</a>
+                        <a href="#contact" class="btn btn-secondary">Talk to us</a>
                     </div>
-                    <a href="#services" class="btn btn-secondary">Learn More</a>
                     <div class="trust-badge">
-                        Serving Canadian Financial Institutions, Insurers, Healthcare & Government
+                        Senior engineering since 2009 · Serving Canada and the United States
                     </div>
                 </div>
                 <div class="hero-visual fade-in">
-                    <!-- Abstract AI Security Visualization -->
-                    <svg width="400" height="300" viewBox="0 0 400 300" style="max-width: 100%; height: auto;">
+                    <svg width="400" height="300" viewBox="0 0 400 300" style="max-width: 100%; height: auto;" aria-hidden="true">
                         <defs>
                             <linearGradient id="heroGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" style="stop-color:#00BFFF;stop-opacity:0.8" />
-                                <stop offset="100%" style="stop-color:#1E293B;stop-opacity:0.8" />
+                                <stop offset="0%" style="stop-color:#2563EB;stop-opacity:0.9" />
+                                <stop offset="100%" style="stop-color:#0F172A;stop-opacity:0.9" />
                             </linearGradient>
                         </defs>
-                        <!-- Shield outline -->
-                        <path d="M200 40 L320 80 L320 180 C320 220 280 260 200 280 C120 260 80 220 80 180 L80 80 Z" 
+                        <path d="M200 40 L320 80 L320 180 C320 220 280 260 200 280 C120 260 80 220 80 180 L80 80 Z"
                               fill="none" stroke="url(#heroGradient)" stroke-width="3"/>
-                        <!-- Neural network nodes -->
-                        <circle cx="150" cy="120" r="8" fill="#00BFFF" opacity="0.8"/>
-                        <circle cx="250" cy="120" r="8" fill="#1E293B" opacity="0.8"/>
-                        <circle cx="200" cy="160" r="10" fill="#7C3AED" opacity="0.8"/>
-                        <circle cx="150" cy="200" r="8" fill="#1E293B" opacity="0.8"/>
-                        <circle cx="250" cy="200" r="8" fill="#00BFFF" opacity="0.8"/>
-                        <!-- Connecting lines -->
-                        <line x1="150" y1="120" x2="200" y2="160" stroke="url(#heroGradient)" stroke-width="2" opacity="0.6"/>
-                        <line x1="250" y1="120" x2="200" y2="160" stroke="url(#heroGradient)" stroke-width="2" opacity="0.6"/>
-                        <line x1="150" y1="200" x2="200" y2="160" stroke="url(#heroGradient)" stroke-width="2" opacity="0.6"/>
-                        <line x1="250" y1="200" x2="200" y2="160" stroke="url(#heroGradient)" stroke-width="2" opacity="0.6"/>
-                        <!-- Data flow indicators -->
-                        <circle cx="120" cy="160" r="4" fill="#00BFFF" opacity="0.6">
-                            <animate attributeName="cx" values="120;200;280" dur="3s" repeatCount="indefinite"/>
-                        </circle>
+                        <rect x="140" y="110" width="120" height="16" rx="4" fill="#DBEAFE"/>
+                        <rect x="140" y="138" width="90" height="16" rx="4" fill="#DBEAFE"/>
+                        <rect x="140" y="166" width="105" height="16" rx="4" fill="#DBEAFE"/>
+                        <path d="M170 215 L192 236 L235 195" fill="none" stroke="#0D9488" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
                     </svg>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Problem Statement Section -->
-    <section class="section">
-        <div class="container">
-            <div class="text-center section-spacing">
-                <h2 class="section-h2">AI Implementation Without Safety is a Risk You Can't Afford</h2>
-                <p class="body-large">Recent incidents and regulatory changes make AI safety non-negotiable for Canadian organizations</p>
-            </div>
-            <div class="grid grid-3">
-                <div class="card stat-card fade-in">
-                    <div class="stat-number">40%</div>
-                    <div class="stat-text">of organizations experienced an AI-related privacy incident in 2024</div>
-                </div>
-                <div class="card stat-card fade-in">
-                    <div class="stat-number">$10M</div>
-                    <div class="stat-text">Quebec Law 25 penalties: Up to $10M or 4% of global revenue</div>
-                </div>
-                <div class="card stat-card fade-in">
-                    <div class="stat-number">100%</div>
-                    <div class="stat-text">Regulatory uncertainty: Bill C-27 stalled, but compliance still required</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Solution Overview Section -->
-    <section class="section" style="background: var(--primary-100);">
-        <div class="container">
-            <div class="text-center section-spacing">
-                <h2 class="section-h2">Ethical AI Built Right From the Start</h2>
-                <p class="body-large">We help organizations build human-centric AI that protects privacy, ensures safety, and meets regulatory requirements</p>
-                <p style="max-width: 600px; margin: 0 auto; font-size: 1.125rem; color: var(--neutral-500);">
-                    Our approach combines expert consulting with cutting-edge technology to ensure your AI systems are safe, transparent, and compliant—without sending your data to third parties.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section class="section" id="services">
-        <div class="container">
-            <div class="text-center section-spacing">
-                <h2 class="section-h2">How We Help You Build Responsible AI</h2>
-                <p class="body-large">Comprehensive services designed for the unique challenges of regulated industries</p>
-            </div>
-            <div class="grid grid-3">
-                <div class="card fade-in">
-                    <i data-lucide="clipboard-check" class="icon icon-primary"></i>
-                    <h3 class="section-h3">AI Safety & Privacy Consulting</h3>
-                    <ul style="list-style: none; padding: 0;">
-                        <li style="margin-bottom: 0.5rem;">✓ Privacy Impact Assessments (PIA)</li>
-                        <li style="margin-bottom: 0.5rem;">✓ Algorithmic Impact Assessments (AIA)</li>
-                        <li style="margin-bottom: 0.5rem;">✓ OSFI EDGE Framework compliance</li>
-                        <li style="margin-bottom: 0.5rem;">✓ PIPEDA, Law 25, and sector-specific regulations</li>
-                    </ul>
-                </div>
-                <div class="card fade-in">
-                    <i data-lucide="search" class="icon"></i>
-                    <h3 class="section-h3">Risk Assessment & Monitoring</h3>
-                    <ul style="list-style: none; padding: 0;">
-                        <li style="margin-bottom: 0.5rem;">✓ Bias detection and fairness audits</li>
-                        <li style="margin-bottom: 0.5rem;">✓ Model safety evaluation</li>
-                        <li style="margin-bottom: 0.5rem;">✓ Privacy breach risk analysis</li>
-                        <li style="margin-bottom: 0.5rem;">✓ Continuous compliance monitoring</li>
-                    </ul>
-                </div>
-                <div class="card fade-in" style="position: relative;">
-                    <div style="position: absolute; top: -10px; right: 20px;">
-                        <span class="coming-badge">Coming Soon</span>
-                    </div>
-                    <i data-lucide="server" class="icon"></i>
-                    <h3 class="section-h3">Private AI Platform</h3>
-                    <ul style="list-style: none; padding: 0;">
-                        <li style="margin-bottom: 0.5rem;">✓ Train models on your own data</li>
-                        <li style="margin-bottom: 0.5rem;">✓ On-premise or private cloud deployment</li>
-                        <li style="margin-bottom: 0.5rem;">✓ Built-in compliance documentation</li>
-                        <li style="margin-bottom: 0.5rem;">✓ Real-time safety monitoring and alerts</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Choose Us Section -->
+    <!-- Problem -->
     <section class="section" style="background: var(--neutral-50);">
         <div class="container">
             <div class="text-center section-spacing">
-                <h2 class="section-h2">Human-Centric AI for a Safer Future</h2>
-                <p class="body-large">Our approach is built on four fundamental pillars</p>
+                <h2 class="section-h2">Built fast. Reviewed by no one.</h2>
+                <p class="body-large">Most startups ship with AI coding tools and a small team. That works until someone outside the company starts asking questions.</p>
             </div>
-            <div class="grid grid-2">
+            <div class="grid grid-3">
                 <div class="card fade-in">
-                    <i data-lucide="shield" class="icon"></i>
-                    <h3 class="section-h3">Privacy First</h3>
-                    <p>Your data never leaves your infrastructure. We design systems that keep sensitive information secure while enabling AI innovation.</p>
+                    <i data-lucide="file-question" class="icon icon-primary"></i>
+                    <h3 class="section-h3">The security questionnaire</h3>
+                    <p>Your first bank, insurer or health-system customer sends a long questionnaire about access control, encryption and data handling. The deal waits on the answers.</p>
                 </div>
                 <div class="card fade-in">
-                    <i data-lucide="file-check" class="icon"></i>
-                    <h3 class="section-h3">Regulatory Ready</h3>
-                    <p>Built-in compliance with Canadian and US regulations. Stay ahead of evolving requirements without constant system updates.</p>
+                    <i data-lucide="search-check" class="icon icon-primary"></i>
+                    <h3 class="section-h3">The due diligence</h3>
+                    <p>Investors in your next round ask for a technical review. Gaps found then cost time, leverage or valuation.</p>
                 </div>
                 <div class="card fade-in">
-                    <i data-lucide="eye" class="icon"></i>
-                    <h3 class="section-h3">Transparent & Explainable</h3>
-                    <p>AI decisions humans can understand and trust. Build confidence in AI systems through clear explanations and audit trails.</p>
-                </div>
-                <div class="card fade-in">
-                    <i data-lucide="heart" class="icon"></i>
-                    <h3 class="section-h3">Ethical by Design</h3>
-                    <p>AI that helps humans, doesn't replace or harm them. Technology designed to augment human capabilities responsibly.</p>
+                    <i data-lucide="scan-eye" class="icon icon-primary"></i>
+                    <h3 class="section-h3">The automated attacker</h3>
+                    <p>The same AI tools that write code quickly also scan for exposed keys, open databases and broken access control. Quickly.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- AI Models Section -->
-    <section class="section" id="models" style="background: var(--primary-900); color: white;">
+    <!-- Services -->
+    <section class="section" id="services">
         <div class="container">
             <div class="text-center section-spacing">
-                <h2 class="section-h2" style="color: white;">Specialized AI Models Built Ethically</h2>
-                <p class="body-large" style="color: #94A3B8; max-width: 800px; margin: 0 auto;">Our models are trained using only publicly available datasets, then fine-tuned with your organization's data in your secure environment—ensuring complete privacy and compliance.</p>
-                <p style="color: var(--secondary-500); font-weight: 600; margin-top: 1rem;">No data ever leaves your infrastructure</p>
+                <h2 class="section-h2">What we do</h2>
+                <p class="body-large">Four services, one goal: a product you can put in front of demanding customers and investors.</p>
             </div>
-
-            <div class="ai-models-grid">
-                <div class="model-card fade-in">
-                    <div class="model-image">
-                        <img src="aegis.png" alt="Aegis Privacy AI Model">
-                    </div>
-                    <div class="model-content">
-                        <h3 class="model-title">Aegis Privacy AI Model</h3>
-                        <p class="model-subtitle">Privacy, Protection, Guardianship</p>
-                        <p class="model-description">Advanced privacy-preserving AI that shields sensitive data while maintaining model performance. Built with differential privacy and federated learning principles.</p>
-                        <div class="model-features">
-                            <span class="feature-tag">Differential Privacy</span>
-                            <span class="feature-tag">Data Anonymization</span>
-                            <span class="feature-tag">Secure Multi-Party Computation</span>
-                        </div>
-                    </div>
+            <div class="grid services-grid">
+                <div class="card fade-in service-card">
+                    <span class="start-badge">Start here</span>
+                    <i data-lucide="shield-check" class="icon icon-primary"></i>
+                    <h3 class="section-h3">Ship-Ready Security</h3>
+                    <p>A fixed-price, 2–3 day check of your web app and API for the high-impact failures fast-built products share. Severity-ranked report, clear fixes, retest included.</p>
+                    <ul class="check-list">
+                        <li>Access control and tenant isolation</li>
+                        <li>Exposed secrets, open databases and storage</li>
+                        <li>API authentication and cloud configuration</li>
+                    </ul>
+                    <a href="ship-ready.html" class="text-link">See the Ship-Ready Check →</a>
                 </div>
-
-                <div class="model-card fade-in">
-                    <div class="model-image">
-                        <img src="phalanx.png" alt="Phalanx Safety AI Model">
-                    </div>
-                    <div class="model-content">
-                        <h3 class="model-title">Phalanx Safety AI Model</h3>
-                        <p class="model-subtitle">Collective Safety, Resilience, Proactive Defense</p>
-                        <p class="model-description">Multi-layered safety system that works in unison to detect, prevent, and mitigate AI-related risks across your entire organization.</p>
-                        <div class="model-features">
-                            <span class="feature-tag">Adversarial Detection</span>
-                            <span class="feature-tag">Risk Assessment</span>
-                            <span class="feature-tag">Incident Response</span>
-                        </div>
-                    </div>
+                <div class="card fade-in service-card">
+                    <i data-lucide="code-2" class="icon icon-primary"></i>
+                    <h3 class="section-h3">Software development and architecture</h3>
+                    <p>Senior engineering for products that have outgrown the prototype: fixing what the review finds, adding tests and CI, and building new features properly.</p>
+                    <ul class="check-list">
+                        <li>JavaScript/TypeScript (Node, React, Next.js) and Python</li>
+                        <li>AWS and Azure</li>
+                        <li>Fixed-price remediation sprints</li>
+                    </ul>
                 </div>
-
-                <div class="model-card fade-in">
-                    <div class="model-image">
-                        <img src="dike.png" alt="Dike Fairness AI Model">
-                    </div>
-                    <div class="model-content">
-                        <h3 class="model-title">Dike Fairness AI Model</h3>
-                        <p class="model-subtitle">Fairness, Justice, Unbiased Outcomes</p>
-                        <p class="model-description">Ensures equitable AI decisions through advanced bias detection, fairness metrics, and algorithmic auditing for compliant, just outcomes.</p>
-                        <div class="model-features">
-                            <span class="feature-tag">Bias Detection</span>
-                            <span class="feature-tag">Fairness Auditing</span>
-                            <span class="feature-tag">Ethical Compliance</span>
-                        </div>
-                    </div>
+                <div class="card fade-in service-card">
+                    <i data-lucide="server" class="icon icon-primary"></i>
+                    <h3 class="section-h3">Private AI in your cloud</h3>
+                    <p>Using an external AI API with customer data can stall a deal with a regulated buyer. We move your AI features into infrastructure you control.</p>
+                    <ul class="check-list">
+                        <li>Open models hosted in your AWS or Azure account</li>
+                        <li>Canadian data residency when required</li>
+                        <li>Documentation your customers' security teams can review</li>
+                    </ul>
                 </div>
-
-                <div class="model-card fade-in">
-                    <div class="model-image">
-                        <img src="ethos.png" alt="Ethos Explainable AI Model">
-                    </div>
-                    <div class="model-content">
-                        <h3 class="model-title">Ethos Explainable AI Model</h3>
-                        <p class="model-subtitle">Explainability, Transparency, Ethical Clarity</p>
-                        <p class="model-description">Provides clear, interpretable AI decisions with full transparency into the reasoning process, building trust and enabling human oversight.</p>
-                        <div class="model-features">
-                            <span class="feature-tag">Decision Transparency</span>
-                            <span class="feature-tag">Interpretable Results</span>
-                            <span class="feature-tag">Human Oversight</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="text-center" style="margin-top: 4rem;">
-                <div class="training-process">
-                    <h3 style="color: white; margin-bottom: 2rem; font-size: 1.5rem;">Our Ethical Training Process</h3>
-                    <div class="process-steps">
-                        <div class="process-step">
-                            <div class="step-number">1</div>
-                            <h4>Public Data Foundation</h4>
-                            <p>Train base models using only publicly available, ethically-sourced datasets</p>
-                        </div>
-                        <div class="process-arrow">→</div>
-                        <div class="process-step">
-                            <div class="step-number">2</div>
-                            <h4>Private Fine-Tuning</h4>
-                            <p>Retrain with your organization's data in your secure environment</p>
-                        </div>
-                        <div class="process-arrow">→</div>
-                        <div class="process-step">
-                            <div class="step-number">3</div>
-                            <h4>Secure Deployment</h4>
-                            <p>Deploy on-premise or private cloud with zero data externalization</p>
-                        </div>
-                    </div>
+                <div class="card fade-in service-card">
+                    <i data-lucide="file-check" class="icon icon-primary"></i>
+                    <h3 class="section-h3">Privacy and compliance</h3>
+                    <p>The paperwork regulated customers ask for, written by someone who understands the system behind it.</p>
+                    <ul class="check-list">
+                        <li>Privacy Impact Assessments (PIA)</li>
+                        <li>PIPEDA, BC PIPA and Quebec Law 25</li>
+                        <li>Security and vendor questionnaire support</li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Target Industries Section -->
+    <!-- How we work -->
+    <section class="section" style="background: var(--primary-900); color: white;">
+        <div class="container">
+            <div class="text-center section-spacing">
+                <h2 class="section-h2" style="color: white;">How an engagement works</h2>
+                <p class="body-large" style="color: #94A3B8;">Small, fixed-price steps. You decide after each one.</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h4>Check</h4>
+                    <p>2–3 days, fixed scope and price, signed authorization before any testing.</p>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h4>Fix</h4>
+                    <p>Your team fixes the findings, or we do it in a fixed-price sprint. The check fee is credited.</p>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h4>Prove</h4>
+                    <p>Retest, plus a one-page summary you can share with customers and investors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries -->
     <section class="section" id="industries">
         <div class="container">
             <div class="text-center section-spacing">
-                <h2 class="section-h2">Built for Regulated Industries</h2>
-                <p class="body-large">Specialized solutions for organizations that can't compromise on privacy or compliance</p>
+                <h2 class="section-h2">Who we work with</h2>
+                <p class="body-large">Funded startups, pre-seed to Series A, whose customers hold them to a high bar.</p>
             </div>
             <div class="grid grid-4">
                 <div class="industry-badge fade-in">
-                    <i data-lucide="building-2"></i>
-                    <div class="industry-label">Financial Services</div>
+                    <i data-lucide="landmark"></i>
+                    <div class="industry-label">Fintech</div>
                 </div>
                 <div class="industry-badge fade-in">
                     <i data-lucide="umbrella"></i>
                     <div class="industry-label">Insurance</div>
                 </div>
                 <div class="industry-badge fade-in">
-                    <i data-lucide="cross"></i>
-                    <div class="industry-label">Healthcare</div>
+                    <i data-lucide="heart-pulse"></i>
+                    <div class="industry-label">Health</div>
                 </div>
                 <div class="industry-badge fade-in">
-                    <i data-lucide="landmark"></i>
-                    <div class="industry-label">Government</div>
+                    <i data-lucide="scale"></i>
+                    <div class="industry-label">Legal and B2B SaaS</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Platform Preview Section -->
-    <section class="section" id="platform">
-        <div class="container">
-            <div class="platform-preview fade-in">
-                <div>
-                    <div class="coming-badge">Coming Q3 2025</div>
-                    <h2>Introducing Our Private AI Platform</h2>
-                    <p style="font-size: 1.25rem; color: #94A3B8; margin-bottom: 2rem;">Launching Q3 2025: A complete solution for building, deploying, and monitoring safe AI systems</p>
-                    <div class="platform-features">
-                        <div>
-                            <h4 style="color: white; margin-bottom: 0.75rem;">Private Model Training</h4>
-                            <p style="color: #94A3B8; font-size: 0.9rem; line-height: 1.5;">Train on your data without privacy risks or external dependencies</p>
-                        </div>
-                        <div>
-                            <h4 style="color: white; margin-bottom: 0.75rem;">Automated Compliance</h4>
-                            <p style="color: #94A3B8; font-size: 0.9rem; line-height: 1.5;">Generate PIAs, AIAs, and audit reports automatically</p>
-                        </div>
-                        <div>
-                            <h4 style="color: white; margin-bottom: 0.75rem;">Safety Dashboard</h4>
-                            <p style="color: #94A3B8; font-size: 0.9rem; line-height: 1.5;">Real-time monitoring for bias, drift, and privacy risks</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- About -->
+    <section class="section" id="about" style="background: var(--neutral-50);">
+        <div class="container narrow">
+            <h2 class="section-h2">Senior, hands-on, accountable</h2>
+            <p class="body-large">XiMil is led by Milton Gonzalez, a solutions architect and full-stack engineer with more than 20 years of experience.</p>
+            <ul class="check-list">
+                <li>Founded and ran a software company in Bogotá from 2009 to 2018, then sold it</li>
+                <li>Former CTO, leading a product engineering team</li>
+                <li>Security posture, data governance and compliance work for regulated organizations</li>
+                <li>Based in Metro Vancouver, working with clients across Canada and the US</li>
+            </ul>
+            <p>You work with the person doing the work. No hand-offs to juniors, no generic scanner reports.</p>
         </div>
     </section>
 
-    <!-- Social Proof Section -->
-    <section class="section" style="background: var(--neutral-50);">
-        <div class="container">
-            <div class="text-center section-spacing">
-                <h2 class="section-h2">Trusted by Forward-Thinking Organizations</h2>
-                <p class="body-large">Join leading Canadian organizations building responsible AI</p>
-                <div style="display: flex; justify-content: center; align-items: center; gap: 2rem; margin-top: 2rem; flex-wrap: wrap;">
-                    <div style="background: var(--surface-white); padding: 1rem 2rem; border-radius: 8px; border: 1px solid var(--border-200);">
-                        <span style="color: var(--neutral-500); font-weight: 600;">Coming Soon</span>
-                    </div>
-                    <div style="background: var(--surface-white); padding: 1rem 2rem; border-radius: 8px; border: 1px solid var(--border-200);">
-                        <span style="color: var(--neutral-500); font-weight: 600;">Your Company Here</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Email Capture Section (Primary Conversion) -->
+    <!-- Contact -->
     <section class="section" id="contact" style="background: var(--primary-900); color: white;">
-        <div class="container">
+        <div class="container narrow">
             <div class="text-center">
-                <h2 style="font-size: 2.5rem; font-weight: 600; margin-bottom: 1rem; color: white;">Be First to Access Our Platform</h2>
-                <p style="font-size: 1.25rem; color: #94A3B8; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">Join our waitlist to receive early access, exclusive updates, and AI safety insights</p>
-                
-                <div class="input-group" style="margin: 3rem auto;">
-                    <input type="email" class="input" placeholder="Enter your email address" id="email-input-footer">
-                    <button class="btn btn-primary btn-input" onclick="joinWaitlistFooter()">Join Waitlist</button>
-                </div>
-
-                <div style="display: flex; gap: 2rem; justify-content: center; align-items: center; margin-bottom: 2rem; flex-wrap: wrap;">
-                    <label style="display: flex; align-items: center; gap: 0.5rem; color: #94A3B8;">
-                        <input type="checkbox" id="newsletter-opt-in" style="accent-color: var(--secondary-500);">
-                        I'd like to receive updates about AI safety, privacy, and regulatory compliance
-                    </label>
-                </div>
-
-                <p style="color: #94A3B8; font-size: 0.875rem; margin-bottom: 1rem;">We respect your privacy. Unsubscribe anytime. See our Privacy Policy.</p>
-                <p style="color: var(--secondary-500); font-weight: 600;">Early waitlist members get priority access and 20% off first year</p>
+                <h2 class="section-h2" style="color: white;">Talk to us</h2>
+                <p class="body-large" style="color: #94A3B8;">Tell us what you're building and who you're selling to. We reply within one business day.</p>
             </div>
+            <form class="contact-form" id="contact-form" data-source="home-contact">
+                <div class="form-row">
+                    <label>Name<input type="text" name="name" class="input" required></label>
+                    <label>Work email<input type="email" name="email" class="input" required></label>
+                </div>
+                <label>Company and website<input type="text" name="company" class="input"></label>
+                <label>What do you need?<textarea name="message" class="input" rows="4"></textarea></label>
+                <button type="submit" class="btn btn-primary">Send</button>
+                <p class="form-status" role="status"></p>
+                <p class="form-note">Prefer email? <a href="mailto:hello@ximil.ai">hello@ximil.ai</a>. We only use your details to reply to you.</p>
+            </form>
         </div>
     </section>
 
@@ -410,163 +254,32 @@
             <div class="footer-content">
                 <div class="footer-brand">
                     <img src="logo.png" alt="XiMil" style="height: 40px; margin-bottom: 1rem;">
-                    <p class="footer-tagline">Building AI that serves humanity</p>
-                    <p style="color: #94A3B8; font-size: 0.875rem;">Proudly Canadian | Serving Canada and United States</p>
+                    <p class="footer-tagline">Security, engineering and private AI for products that handle sensitive data</p>
+                    <p style="color: #94A3B8; font-size: 0.875rem;">XiMil Technologies Corp. · Metro Vancouver, BC · Serving Canada and the United States</p>
                 </div>
                 <div>
                     <h4 style="color: white; font-weight: 600; margin-bottom: 1rem;">Company</h4>
                     <ul class="footer-links">
-                        <li><a href="#about">About Us</a></li>
                         <li><a href="#services">Services</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 style="color: white; font-weight: 600; margin-bottom: 1rem;">Resources</h4>
-                    <ul class="footer-links">
-                        <li><a href="#privacy">Privacy Policy</a></li>
-                        <li><a href="#terms">Terms of Service</a></li>
+                        <li><a href="ship-ready.html">Ship-Ready Check</a></li>
+                        <li><a href="#about">About</a></li>
                         <li><a href="articles.html">News</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h4 style="color: white; font-weight: 600; margin-bottom: 1rem;">Connect</h4>
+                    <h4 style="color: white; font-weight: 600; margin-bottom: 1rem;">Contact</h4>
                     <ul class="footer-links">
-                        <li><a href="/cdn-cgi/l/email-protection#c4aca1a8a8ab84bcada9ada8eaa5ad"><span class="__cf_email__" data-cfemail="29414c454546695140444045074840">[email&#160;protected]</span></a></li>
-                        <li><a href="#linkedin">
-                            <i data-lucide="linkedin" style="width: 16px; height: 16px; vertical-align: middle; margin-right: 0.5rem;"></i>
-                            LinkedIn
-                        </a></li>
+                        <li><a href="mailto:hello@ximil.ai">hello@ximil.ai</a></li>
+                        <li><a href="#contact">Contact form</a></li>
                     </ul>
                 </div>
             </div>
         </div>
     </footer>
 
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-        // Initialize Lucide icons
-        lucide.createIcons();
-
-        // Waitlist form functions
-        function sendEmailToLambda(email, source) {
-            const data = JSON.stringify({
-                email: email,
-                source: source
-            });
-            
-            fetch(URL, {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                },
-                body: data
-            })
-            .then(response => {
-                if (!response.ok) {
-                    throw new Error('Network response was not ok');
-                }
-                return response.json();
-            })
-            .then(data => {
-                console.log('Success:', data);
-            })
-            .catch((error) => {
-                console.error('Error sending email:', error);
-            });
-        }
-
-        function joinWaitlist() {
-            const email = document.getElementById('email-input').value;
-            if (email) {
-                sendEmailToLambda(email, 'hero-section');
-                alert(`Thank you! We'll notify ${email} when our platform is ready.`);
-                document.getElementById('email-input').value = '';
-            } else {
-                alert('Please enter a valid email address.');
-            }
-        }
-
-        function joinWaitlistFooter() {
-            const email = document.getElementById('email-input-footer').value;
-            const newsletterOptIn = document.getElementById('newsletter-opt-in').checked;
-            
-            if (email) {
-                sendEmailToLambda(email, 'footer-section' + (newsletterOptIn ? '-newsletter' : ''));
-                alert(`Thank you! We'll notify ${email} when our platform is ready.${newsletterOptIn ? ' You will also receive our newsletter.' : ''}`);
-                document.getElementById('email-input-footer').value = '';
-                document.getElementById('newsletter-opt-in').checked = false;
-            } else {
-                alert('Please enter a valid email address.');
-            }
-        }
-
-        // Scroll animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.animationDelay = `${Math.random() * 0.3}s`;
-                    entry.target.classList.add('fade-in');
-                }
-            });
-        }, observerOptions);
-
-        // Observe all fade-in elements
-        document.addEventListener('DOMContentLoaded', () => {
-            const fadeElements = document.querySelectorAll('.card, .industry-badge, .platform-preview, .model-card');
-            fadeElements.forEach(el => observer.observe(el));
-
-            // Trigger hero animations
-            setTimeout(() => {
-                document.querySelectorAll('.hero .fade-in').forEach(el => {
-                    el.classList.add('fade-in');
-                });
-            }, 100);
-        });
-
-        // Navigation functions
-        function scrollToWaitlist() {
-            const waitlistSection = document.querySelector('#contact');
-            if (waitlistSection) {
-                waitlistSection.scrollIntoView({
-                    behavior: 'smooth',
-                    block: 'start'
-                });
-                // Focus on the email input field after scrolling
-                setTimeout(() => {
-                    document.getElementById('email-input-footer').focus();
-                }, 500);
-            }
-        }
-
-        function toggleMobileMenu() {
-            const navLinks = document.querySelector('.nav-links');
-            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
-        }
-
-        // Smooth scroll for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-    </script>
-
-    <!-- Send email info -->
     <script>
       var URL = "https://ucwoi52fs0.execute-api.us-west-2.amazonaws.com/default/ximilcorp-marketing-website-production-email-sender";
     </script>
-    <script src="serverless.contact.js"></script>
+    <script src="site.js"></script>
 </body>
 </html>
