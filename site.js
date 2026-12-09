@@ -1,12 +1,17 @@
 // Shared scripts for the XiMil site
 
+const API_URL = "https://ucwoi52fs0.execute-api.us-west-2.amazonaws.com/default/ximilcorp-marketing-website-production-email-sender";
+
 if (window.lucide) {
     lucide.createIcons();
 }
 
-function toggleMobileMenu() {
-    const navLinks = document.querySelector('.nav-links');
-    navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+const menuToggle = document.querySelector('.mobile-menu-toggle');
+if (menuToggle) {
+    menuToggle.addEventListener('click', () => {
+        const navLinks = document.querySelector('.nav-links');
+        navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+    });
 }
 
 // Smooth scroll for same-page anchors
@@ -41,7 +46,7 @@ document.querySelectorAll('.contact-form').forEach(form => {
         button.disabled = true;
         setStatus('Sending…', 'pending');
 
-        fetch(URL, {
+        fetch(API_URL, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(data),
