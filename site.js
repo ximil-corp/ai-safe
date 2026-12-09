@@ -43,7 +43,7 @@ document.querySelectorAll('.contact-form').forEach(form => {
             form.reset();
         })
         .catch(() => {
-            status.textContent = 'Something went wrong. Please email hello@ximil.ai instead.';
+            status.textContent = 'Something went wrong. Please email info@ximilcorp.com instead.';
         })
         .finally(() => {
             button.disabled = false;
