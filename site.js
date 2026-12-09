@@ -29,23 +29,35 @@ document.querySelectorAll('.contact-form').forEach(form => {
         const data = Object.fromEntries(new FormData(form).entries());
         data.source = form.dataset.source || 'website';
 
+        const setStatus = (text, kind) => {
+            status.textContent = text;
+            status.className = 'form-status' + (kind ? ' form-status--' + kind : '');
+        };
+
+        // Give up after 15 seconds instead of waiting for the gateway timeout
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 15000);
+
         button.disabled = true;
-        status.textContent = 'Sending…';
+        setStatus('Sending…', 'pending');
 
         fetch(URL, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(data)
+            body: JSON.stringify(data),
+            signal: controller.signal
         })
         .then(response => {
-            if (!response.ok) throw new Error('Request failed');
-            status.textContent = 'Thanks. We will reply within one business day.';
+            if (!response.ok) throw new Error('HTTP ' + response.status);
+            setStatus('Thanks, your message was sent. We will reply within one business day.', 'ok');
             form.reset();
         })
-        .catch(() => {
-            status.textContent = 'Something went wrong. Please email info@ximilcorp.com instead.';
+        .catch(error => {
+            console.error('Contact form failed:', error);
+            setStatus('Your message was not sent. Please try again, or email us at info@ximilcorp.com.', 'error');
         })
         .finally(() => {
+            clearTimeout(timer);
             button.disabled = false;
         });
     });

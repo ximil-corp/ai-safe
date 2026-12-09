@@ -957,3 +957,6 @@ body {
 .legal p { line-height: 1.7; margin-bottom: 1rem; color: var(--neutral-500); }
 .legal .legal-date { color: var(--neutral-500); font-size: 0.875rem; margin-bottom: 2rem; }
 .legal a { color: var(--primary-600); }
+.form-status--pending { color: #CBD5E1; }
+.form-status--ok { color: #ECFDF5; background: rgba(13, 148, 136, 0.25); border: 1px solid #0D9488; border-radius: 8px; padding: 0.75rem 1rem; }
+.form-status--error { color: #FEF2F2; background: rgba(220, 38, 38, 0.25); border: 1px solid #DC2626; border-radius: 8px; padding: 0.75rem 1rem; }
