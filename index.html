@@ -3,16 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>XiMil | Security, Engineering and Private AI for Products That Handle Sensitive Data</title>
-    <meta name="description" content="XiMil is a Vancouver engineering and security firm. We review, harden and build software for startups in fintech, insurance, health and legal, so their customers' security teams say yes.">
+    <title>White-Label Application Security Reviews for MSPs | XiMil</title>
+    <meta name="description" content="Add fixed-scope application and API security reviews to your MSP offer, delivered white-label by XiMil. Your brand, your client, no AppSec hire required.">
 
-    <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Icons -->
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
-
-    <!-- Stylesheet -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -25,10 +20,11 @@
                 </a>
                 <nav>
                     <ul class="nav-links">
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="articles.html">News</a></li>
-                        <li><a href="#contact" class="btn btn-primary">Talk to us</a></li>
+                        <li><a href="#gap">The gap</a></li>
+                        <li><a href="#offer">What you can sell</a></li>
+                        <li><a href="#how">How it works</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact" class="btn btn-primary">Partner intro</a></li>
                     </ul>
                     <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Open menu">
                         <i data-lucide="menu"></i>
@@ -40,189 +36,182 @@
 
     <!-- Hero -->
     <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="fade-in">
-                    <h1 class="display-h1">Ship software your customers' security teams will approve</h1>
-                    <p class="body-large">XiMil is a Vancouver engineering and security firm. We review, harden and build products for startups in fintech, insurance, health and legal, so the bank, insurer or health authority on the other side of the deal says yes.</p>
-                    <div class="cta-row">
-                        <a href="ship-ready.html" class="btn btn-primary">Get a Ship-Ready Check</a>
-                        <a href="#contact" class="btn btn-secondary">Talk to us</a>
-                    </div>
-                    <div class="trust-badge">
-                        Senior engineering since 2009 · Serving Canada and the United States
-                    </div>
-                </div>
-                <div class="hero-visual fade-in">
-                    <svg width="400" height="300" viewBox="0 0 400 300" style="max-width: 100%; height: auto;" aria-hidden="true">
-                        <defs>
-                            <linearGradient id="heroGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" style="stop-color:#2563EB;stop-opacity:0.9" />
-                                <stop offset="100%" style="stop-color:#0F172A;stop-opacity:0.9" />
-                            </linearGradient>
-                        </defs>
-                        <path d="M200 40 L320 80 L320 180 C320 220 280 260 200 280 C120 260 80 220 80 180 L80 80 Z"
-                              fill="none" stroke="url(#heroGradient)" stroke-width="3"/>
-                        <rect x="140" y="110" width="120" height="16" rx="4" fill="#DBEAFE"/>
-                        <rect x="140" y="138" width="90" height="16" rx="4" fill="#DBEAFE"/>
-                        <rect x="140" y="166" width="105" height="16" rx="4" fill="#DBEAFE"/>
-                        <path d="M170 215 L192 236 L235 195" fill="none" stroke="#0D9488" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                </div>
+        <div class="container narrow text-center">
+            <p class="eyebrow">For MSPs</p>
+            <h1 class="display-h1">Add application security reviews to your offer. We deliver them under your brand.</h1>
+            <p class="body-large">Your clients are shipping web apps, portals and AI features faster than ever. XiMil runs the fixed-scope security review behind the scenes, you present the report, and the client stays yours.</p>
+            <div class="cta-row cta-center">
+                <a href="#contact" class="btn btn-primary">Request a partner intro</a>
+                <a href="#how" class="btn btn-secondary">How white-label works</a>
             </div>
+            <p class="trust-badge">White-label delivery · Fixed scope · Signed authorization before any testing · No AppSec hire</p>
         </div>
     </section>
 
-    <!-- Problem -->
-    <section class="section" style="background: var(--neutral-50);">
+    <!-- The gap -->
+    <section class="section" id="gap" style="background: var(--neutral-50);">
+        <div class="container narrow text-center">
+            <h2 class="section-h2">You cover the network. Who covers the application?</h2>
+            <p class="body-large">Endpoints, backups, patching and monitoring are handled. Then a client launches a customer portal, adds an AI feature, or gets a security questionnaire from a large customer or insurer, and the questions move to access control, exposed keys, open databases and APIs. That is the gap we fill for your team.</p>
+        </div>
+    </section>
+
+    <!-- What you can sell -->
+    <section class="section" id="offer">
         <div class="container">
             <div class="text-center section-spacing">
-                <h2 class="section-h2">Built fast. Reviewed by no one.</h2>
-                <p class="body-large">Most startups ship with AI coding tools and a small team. That works until someone outside the company starts asking questions.</p>
+                <h2 class="section-h2">What you can sell</h2>
+                <p class="body-large">Three offers you can put in front of clients without building an application security practice.</p>
             </div>
             <div class="grid grid-3">
                 <div class="card fade-in">
-                    <i data-lucide="file-question" class="icon icon-primary"></i>
-                    <h3 class="section-h3">The security questionnaire</h3>
-                    <p>Your first bank, insurer or health-system customer sends a long questionnaire about access control, encryption and data handling. The deal waits on the answers.</p>
-                </div>
-                <div class="card fade-in">
-                    <i data-lucide="search-check" class="icon icon-primary"></i>
-                    <h3 class="section-h3">The due diligence</h3>
-                    <p>Investors in your next round ask for a technical review. Gaps found then cost time, leverage or valuation.</p>
-                </div>
-                <div class="card fade-in">
-                    <i data-lucide="scan-eye" class="icon icon-primary"></i>
-                    <h3 class="section-h3">The automated attacker</h3>
-                    <p>The same AI tools that write code quickly also scan for exposed keys, open databases and broken access control. Quickly.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services -->
-    <section class="section" id="services">
-        <div class="container">
-            <div class="text-center section-spacing">
-                <h2 class="section-h2">What we do</h2>
-                <p class="body-large">Four services, one goal: a product you can put in front of demanding customers and investors.</p>
-            </div>
-            <div class="grid services-grid">
-                <div class="card fade-in service-card">
-                    <span class="start-badge">Start here</span>
                     <i data-lucide="shield-check" class="icon icon-primary"></i>
-                    <h3 class="section-h3">Ship-Ready Security</h3>
-                    <p>A fixed-price, 2–3 day check of your web app and API for the high-impact failures fast-built products share. Severity-ranked report, clear fixes, retest included.</p>
-                    <ul class="check-list">
-                        <li>Access control and tenant isolation</li>
-                        <li>Exposed secrets, open databases and storage</li>
-                        <li>API authentication and cloud configuration</li>
-                    </ul>
-                    <a href="ship-ready.html" class="text-link">See the Ship-Ready Check →</a>
+                    <h3 class="section-h3">Application security review</h3>
+                    <p>A focused 2–3 day check of a client's web app and API, delivered as a severity-ranked report under your brand, with evidence and concrete fixes.</p>
                 </div>
-                <div class="card fade-in service-card">
-                    <i data-lucide="code-2" class="icon icon-primary"></i>
-                    <h3 class="section-h3">Software development and architecture</h3>
-                    <p>Senior engineering for products that have outgrown the prototype: fixing what the review finds, adding tests and CI, and building new features properly.</p>
-                    <ul class="check-list">
-                        <li>JavaScript/TypeScript (Node, React, Next.js) and Python</li>
-                        <li>AWS and Azure</li>
-                        <li>Fixed-price remediation sprints</li>
-                    </ul>
+                <div class="card fade-in">
+                    <i data-lucide="radar" class="icon icon-primary"></i>
+                    <h3 class="section-h3">Monthly application watch</h3>
+                    <p>Recurring checks for exposed secrets, vulnerable dependencies, access changes and configuration drift, summarized in a short monthly report you can forward.</p>
                 </div>
-                <div class="card fade-in service-card">
-                    <i data-lucide="server" class="icon icon-primary"></i>
-                    <h3 class="section-h3">Private AI in your cloud</h3>
-                    <p>Using an external AI API with customer data can stall a deal with a regulated buyer. We move your AI features into infrastructure you control.</p>
-                    <ul class="check-list">
-                        <li>Open models hosted in your AWS or Azure account</li>
-                        <li>Canadian data residency when required</li>
-                        <li>Documentation your customers' security teams can review</li>
-                    </ul>
-                </div>
-                <div class="card fade-in service-card">
-                    <i data-lucide="file-check" class="icon icon-primary"></i>
-                    <h3 class="section-h3">Privacy and compliance</h3>
-                    <p>The paperwork regulated customers ask for, written by someone who understands the system behind it.</p>
-                    <ul class="check-list">
-                        <li>Privacy Impact Assessments (PIA)</li>
-                        <li>PIPEDA, BC PIPA and Quebec Law 25</li>
-                        <li>Security and vendor questionnaire support</li>
-                    </ul>
+                <div class="card fade-in">
+                    <i data-lucide="file-check-2" class="icon icon-primary"></i>
+                    <h3 class="section-h3">Questionnaire support</h3>
+                    <p>Help answering the application security sections of customer and cyber-insurance questionnaires, based on what the review actually found and fixed.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- How we work -->
-    <section class="section" style="background: var(--primary-900); color: white;">
+    <!-- What we check -->
+    <section class="section" id="what" style="background: var(--neutral-50);">
         <div class="container">
             <div class="text-center section-spacing">
-                <h2 class="section-h2" style="color: white;">How an engagement works</h2>
-                <p class="body-large" style="color: #94A3B8;">Small, fixed-price steps. You decide after each one.</p>
+                <h2 class="section-h2">What we check in your clients' applications</h2>
+                <p class="body-large">The high-impact failures we see most in products built fast, often with AI coding tools.</p>
             </div>
-            <div class="process-steps">
+            <div class="grid grid-3">
+                <div class="card fade-in">
+                    <i data-lucide="users" class="icon icon-primary"></i>
+                    <h3 class="section-h3">Access control</h3>
+                    <p>Can one user read or change another user's data by changing an ID? Can a regular user reach admin functions? Are tenants really isolated?</p>
+                </div>
+                <div class="card fade-in">
+                    <i data-lucide="key-round" class="icon icon-primary"></i>
+                    <h3 class="section-h3">Exposed secrets</h3>
+                    <p>API keys and credentials in the code sent to every browser, or left in repository history.</p>
+                </div>
+                <div class="card fade-in">
+                    <i data-lucide="database" class="icon icon-primary"></i>
+                    <h3 class="section-h3">Open databases and storage</h3>
+                    <p>Backends reachable straight from the browser, such as Supabase without row-level security or open Firebase rules, and public cloud storage.</p>
+                </div>
+                <div class="card fade-in">
+                    <i data-lucide="lock" class="icon icon-primary"></i>
+                    <h3 class="section-h3">Authentication and APIs</h3>
+                    <p>Endpoints that answer without a session, weak token handling, password reset flaws and missing rate limits.</p>
+                </div>
+                <div class="card fade-in">
+                    <i data-lucide="cloud" class="icon icon-primary"></i>
+                    <h3 class="section-h3">Cloud configuration</h3>
+                    <p>A read-only look at AWS or Azure: overly broad permissions, public resources, missing logs and backups.</p>
+                </div>
+                <div class="card fade-in">
+                    <i data-lucide="bot" class="icon icon-primary"></i>
+                    <h3 class="section-h3">AI features</h3>
+                    <p>If the product uses an LLM: prompt injection that leaks other users' data or triggers actions it should not.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how">
+        <div class="container">
+            <div class="text-center section-spacing">
+                <h2 class="section-h2">How white-label delivery works</h2>
+            </div>
+            <div class="process-steps dark-text">
                 <div class="process-step">
                     <div class="step-number">1</div>
-                    <h4>Check</h4>
-                    <p>2–3 days, fixed scope and price, signed authorization before any testing.</p>
+                    <h4>You sell it</h4>
+                    <p>You offer the review under your brand at your price. Partner pricing is fixed per scope and shared privately, never published.</p>
                 </div>
                 <div class="process-arrow">→</div>
                 <div class="process-step">
                     <div class="step-number">2</div>
-                    <h4>Fix</h4>
-                    <p>Your team fixes the findings, or we do it in a fixed-price sprint. The check fee is credited.</p>
+                    <h4>We test</h4>
+                    <p>Written scope and signed authorization first. Test accounts come through you. Staging is preferred, production only with written sign-off.</p>
                 </div>
                 <div class="process-arrow">→</div>
                 <div class="process-step">
                     <div class="step-number">3</div>
-                    <h4>Prove</h4>
-                    <p>Retest, plus a one-page summary you can share with customers and investors.</p>
+                    <h4>You present</h4>
+                    <p>You receive the branded report, a plain-language summary and a walkthrough with our engineer, so your team can present with confidence.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Industries -->
-    <section class="section" id="industries">
+    <!-- Partner rules -->
+    <section class="section" id="rules" style="background: var(--primary-900); color: white;">
         <div class="container">
             <div class="text-center section-spacing">
-                <h2 class="section-h2">Who we work with</h2>
-                <p class="body-large">Funded startups, pre-seed to Series A, whose customers hold them to a high bar.</p>
+                <h2 class="section-h2" style="color: white;">Partner rules, in plain language</h2>
             </div>
-            <div class="grid grid-4">
-                <div class="industry-badge fade-in">
-                    <i data-lucide="landmark"></i>
-                    <div class="industry-label">Fintech</div>
-                </div>
-                <div class="industry-badge fade-in">
-                    <i data-lucide="umbrella"></i>
-                    <div class="industry-label">Insurance</div>
-                </div>
-                <div class="industry-badge fade-in">
-                    <i data-lucide="heart-pulse"></i>
-                    <div class="industry-label">Health</div>
-                </div>
-                <div class="industry-badge fade-in">
-                    <i data-lucide="scale"></i>
-                    <div class="industry-label">Legal and B2B SaaS</div>
-                </div>
+            <div class="grid grid-2 deliverables">
+                <ul class="check-list light">
+                    <li>The client is yours. We do not sell around you or solicit your clients directly.</li>
+                    <li>Reports carry your brand. Our name stays out of the client deliverable.</li>
+                    <li>Scope, price and delivery date are agreed in writing before testing starts.</li>
+                </ul>
+                <ul class="check-list light">
+                    <li>Fixes can be done by your team or the client's developers. A retest of Critical and High findings is included.</li>
+                    <li>This complements your security stack. It does not replace endpoint protection, monitoring or backups.</li>
+                    <li>It is a focused application review, not a full penetration test, and the report says plainly what was and was not covered.</li>
+                </ul>
             </div>
         </div>
     </section>
 
-    <!-- About -->
-    <section class="section" id="about" style="background: var(--neutral-50);">
+    <!-- Fit -->
+    <section class="section" id="fit">
+        <div class="container">
+            <div class="text-center section-spacing">
+                <h2 class="section-h2">A good fit if your clients run their own applications</h2>
+                <p class="body-large">Customer portals, internal tools, SaaS products, e-commerce backends or AI features. If a client only uses third-party software and runs no application of their own, this review is not the right offer for them, and we will tell you before you sell it.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" style="background: var(--neutral-50);">
         <div class="container narrow">
-            <h2 class="section-h2">Senior, hands-on, accountable</h2>
-            <p class="body-large">XiMil is led by Milton Gonzalez, a solutions architect and full-stack engineer with more than 20 years of experience.</p>
-            <ul class="check-list">
-                <li>Founded and ran a software company in Bogotá from 2009 to 2018, then sold it</li>
-                <li>Former CTO, leading a product engineering team</li>
-                <li>Security posture, data governance and compliance work for regulated organizations</li>
-                <li>Based in Metro Vancouver, working with clients across Canada and the US</li>
-            </ul>
-            <p>You work with the person doing the work. No hand-offs to juniors, no generic scanner reports.</p>
+            <h2 class="section-h2 text-center">Questions MSPs ask</h2>
+            <details class="faq">
+                <summary>Will our client know XiMil did the review?</summary>
+                <p>Only if you want them to. The report and summary are delivered under your brand, and client communication goes through you. If a walkthrough with the client helps, we join as your application security partner.</p>
+            </details>
+            <details class="faq">
+                <summary>How is partner pricing handled?</summary>
+                <p>Partner pricing is fixed per agreed scope and shared privately with partners. You set the price your client pays. We do not publish a direct price that undercuts you.</p>
+            </details>
+            <details class="faq">
+                <summary>Is this a penetration test?</summary>
+                <p>No. It is a focused, manual review of the highest-impact application risks, with its scope stated plainly in the report. If a client needs a full penetration test for SOC 2 or a contract, we scope that separately with you.</p>
+            </details>
+            <details class="faq">
+                <summary>What access do you need?</summary>
+                <p>Test accounts for the roles in scope and, where included, read-only access to the repository or cloud account. Staging is preferred. Production testing happens only with written authorization, with no load testing and no changes to real data.</p>
+            </details>
+            <details class="faq">
+                <summary>Who fixes the findings?</summary>
+                <p>Your team or the client's developers, using the concrete fix steps in the report. If neither has capacity, fixes can be quoted through you, so the client relationship stays with your MSP.</p>
+            </details>
+            <details class="faq">
+                <summary>Which stacks do you cover?</summary>
+                <p>Web apps and APIs in JavaScript/TypeScript (Node, React, Next.js) and Python, on AWS, Azure, Vercel, Supabase and Firebase. Native mobile apps and smart contracts are out of scope.</p>
+            </details>
         </div>
     </section>
 
@@ -230,17 +219,17 @@
     <section class="section" id="contact" style="background: var(--primary-900); color: white;">
         <div class="container narrow">
             <div class="text-center">
-                <h2 class="section-h2" style="color: white;">Talk to us</h2>
-                <p class="body-large" style="color: #94A3B8;">Tell us what you're building and who you're selling to. We reply within one business day.</p>
+                <h2 class="section-h2" style="color: white;">Request a partner intro</h2>
+                <p class="body-large" style="color: #94A3B8;">Tell us about your MSP and the kinds of applications your clients run. We reply within one business day with partner pricing and a sample report.</p>
             </div>
-            <form class="contact-form" id="contact-form" data-source="home-contact">
+            <form class="contact-form" id="contact-form" data-source="ship-ready-msp">
                 <div class="form-row">
                     <label>Name<input type="text" name="name" class="input" required></label>
                     <label>Work email<input type="email" name="email" class="input" required></label>
                 </div>
-                <label>Company and website<input type="text" name="company" class="input"></label>
-                <label>What do you need?<textarea name="message" class="input" rows="4"></textarea></label>
-                <button type="submit" class="btn btn-primary">Send</button>
+                <label>MSP company<input type="text" name="company" class="input" required></label>
+                <label>What applications do your clients run? (portals, SaaS, AI features, sectors)<textarea name="message" class="input" rows="4"></textarea></label>
+                <button type="submit" class="btn btn-primary">Request partner pricing and sample report</button>
                 <p class="form-status" role="status"></p>
                 <p class="form-note">Prefer email? <a href="mailto:info@ximilcorp.com">info@ximilcorp.com</a>. We only use your details to reply to you. See our <a href="privacy.html">privacy policy</a>.</p>
             </form>
@@ -253,23 +242,22 @@
             <div class="footer-content">
                 <div class="footer-brand">
                     <img src="logo.png" alt="XiMil" style="height: 40px; margin-bottom: 1rem;">
-                    <p class="footer-tagline">Security, engineering and private AI for products that handle sensitive data</p>
+                    <p class="footer-tagline">White-label application security reviews for MSPs</p>
                     <p style="color: #94A3B8; font-size: 0.875rem;">XiMil Technologies Corp. · Metro Vancouver, BC · Serving Canada and the United States</p>
                 </div>
                 <div>
-                    <h4 style="color: white; font-weight: 600; margin-bottom: 1rem;">Company</h4>
+                    <h4 style="color: white; font-weight: 600; margin-bottom: 1rem;">For MSPs</h4>
                     <ul class="footer-links">
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="ship-ready.html">Ship-Ready Check</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="articles.html">News</a></li>
+                        <li><a href="#offer">What you can sell</a></li>
+                        <li><a href="#how">How white-label works</a></li>
+                        <li><a href="#faq">Partner FAQ</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 style="color: white; font-weight: 600; margin-bottom: 1rem;">Contact</h4>
                     <ul class="footer-links">
                         <li><a href="mailto:info@ximilcorp.com">info@ximilcorp.com</a></li>
-                        <li><a href="#contact">Contact form</a></li>
+                        <li><a href="#contact">Partner intro</a></li>
                         <li><a href="privacy.html">Privacy policy</a></li>
                     </ul>
                 </div>
